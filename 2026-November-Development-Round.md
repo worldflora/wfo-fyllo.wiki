@@ -28,6 +28,6 @@ I've also added the full path to the head of the folder picker.
 
 <img width="578" height="616" alt="image" src="https://github.com/user-attachments/assets/39d235ba-16aa-4092-978f-6916370928a5" />
 
-There is an edgecase where it might appear to fail. If you open the browser on a page, browse around then close it without picking a new file then open it again it will default to the value stored on that page you launched it from not the one you last looked at in the browser. Is this a bug of feature? It would be hard to sort out so I'm calling it a feature! 
+There is an edgecase where it might appear to fail. If you open the browser on a page, browse around then close it without picking a new file then open it again it will default to the value stored on that page you launched it from not the one you last looked at in the browser. Is this a bug or feature? It would be hard to sort out so I'm calling it a feature! 
 
 Generally it should be easier to use.
