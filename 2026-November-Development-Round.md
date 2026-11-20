@@ -18,6 +18,16 @@ The new feature in Fyllo is a switch for taxon indexing. If any data associated 
 
 You can override the switch by clicking on it and thus force 24 hrs of indexing or prevent the indexing till the next change is made.
 
+## You can now sort snippets by various feels
 
+<img width="798" height="414" alt="image" src="https://github.com/user-attachments/assets/1b7ce10e-679b-4d84-afee-6c77db163e32" />
 
+## The GitHub browser remembers the last folder
 
+I've also added the full path to the head of the folder picker. 
+
+<img width="578" height="616" alt="image" src="https://github.com/user-attachments/assets/39d235ba-16aa-4092-978f-6916370928a5" />
+
+There is an edgecase where it might appear to fail. If you open the browser on a page, browse around then close it without picking a new file then open it again it will default to the value stored on that page you launched it from not the one you last looked at in the browser. Is this a bug of feature? It would be hard to sort out so I'm calling it a feature! 
+
+Generally it should be easier to use.
